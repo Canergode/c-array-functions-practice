@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int countPassed(int scores[],int size)
+{
+    int count = 0;
+
+    for(int i = 0;i < size;i++)
+    {
+        if(scores[i] > 50)
+        {
+            count++;
+        }
+    }
+    return count;
+}
+
+int main()
+{
+    int scores[6] = {45,70,85,32,90,60};
+
+    int result;
+
+    result = countPassed(scores,6);
+
+    printf("Number of passed students:%d\n",result);
+
+    return 0;
+}
